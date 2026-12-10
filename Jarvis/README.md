@@ -4,7 +4,7 @@
 
 **Made by Bhavya Datta**
 
-JARVIS is a beginner Python project that I built to practise programming fundamentals while creating a simple personal assistant.
+JARVIS is a beginner Python project that I built to practice programming fundamentals while creating a simple personal assistant.
 
 It can interact with users, perform calculations, remember a favourite game using a text file, and open websites through a web browser.
 
